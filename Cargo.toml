@@ -1,0 +1,14 @@
+[package]
+name = "estruturas_dados"
+version = "0.1.0"
+edition = "2021"
+authors = ["Seu Nome"]
+description = "Desafio de Estruturas de Dados: Lista Simples, Lista Circular Dupla e Pilha com Analisador Sintático"
+
+[dependencies]
+
+[dev-dependencies]
+
+[[bin]]
+name = "estruturas_dados"
+path = "src/main.rs"
